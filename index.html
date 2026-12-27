@@ -1,0 +1,1127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Suresh N. Mali | Principal Portfolio</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+:root {
+    --navy: #142238;
+    --dark: #0d1829;
+    --gold: #c6a16b;
+    --text: #263247;
+    --muted: #687386;
+    --light: #f5f7fa;
+    --sidebar: 270px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+    background: white;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--sidebar);
+    padding: 30px 22px;
+    background: linear-gradient(180deg, var(--navy), var(--dark));
+    color: white;
+    text-align: center;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.profile-img {
+    width: 135px;
+    height: 135px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,.25);
+    margin: 0 auto 15px;
+}
+
+.sidebar h1 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.sidebar .designation {
+    font-size: 12px;
+    color: #b8c2d0;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.1);
+    display: grid;
+    place-items: center;
+    transition: .3s;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+}
+
+.nav-menu {
+    text-align: left;
+}
+
+.nav-menu a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 12px;
+    color: #d1d8e1;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.nav-menu a i {
+    font-size: 18px;
+    width: 20px;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--gold);
+    background: rgba(255,255,255,.07);
+}
+
+/* MAIN CONTENT */
+
+.main {
+    margin-left: var(--sidebar);
+    width: calc(100% - var(--sidebar));
+    min-width: 0;
+}
+
+/* MOBILE NAVIGATION */
+
+.mobile-header {
+    display: none;
+    background: var(--navy);
+    color: white;
+    padding: 15px 20px;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+
+.menu-btn {
+    background: transparent;
+    border: 0;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        url("assets/img/college.jpg")
+        center center / cover no-repeat;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(8,17,31,.93),
+        rgba(8,17,31,.65)
+    );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero h2 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0 10px;
+}
+
+.hero h3 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.hero p {
+    margin: 22px 0;
+    color: #e0e5ec;
+    line-height: 1.8;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 13px 23px;
+    background: var(--gold);
+    color: white;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.hero-btn:hover {
+    background: transparent;
+    border: 1px solid white;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 80px 7%;
+}
+
+.section-light {
+    background: var(--light);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    color: var(--navy);
+    margin: 8px 0;
+}
+
+.section-title p {
+    color: var(--muted);
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: var(--gold);
+    margin: 18px auto 0;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 330px 1fr;
+    gap: 45px;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.about-content h3 {
+    font-size: 25px;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: var(--muted);
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.detail {
+    background: white;
+    border: 1px solid #e8ebef;
+    border-radius: 5px;
+    padding: 13px;
+    font-size: 13px;
+}
+
+.detail i {
+    color: var(--gold);
+    margin-right: 7px;
+}
+
+/* TIMELINE */
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+}
+
+.timeline-item {
+    padding: 24px;
+    margin-bottom: 20px;
+    background: white;
+    border-left: 4px solid var(--gold);
+    border-radius: 5px;
+    box-shadow: 0 7px 25px rgba(0,0,0,.06);
+}
+
+.timeline-item h3 {
+    color: var(--navy);
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.timeline-item h4 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+}
+
+/* CARDS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 8px;
+    border: 1px solid #e8ebef;
+    box-shadow: 0 7px 25px rgba(0,0,0,.05);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: #f4eadb;
+    color: var(--gold);
+    font-size: 25px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.gallery-card {
+    overflow: hidden;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.gallery-caption {
+    padding: 18px;
+}
+
+.gallery-caption h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.gallery-caption p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact-card {
+    display: flex;
+    gap: 15px;
+    padding: 23px;
+    background: white;
+    border: 1px solid #e8ebef;
+    border-radius: 7px;
+}
+
+.contact-card i {
+    font-size: 25px;
+    color: var(--gold);
+}
+
+.contact-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.contact-card p {
+    font-size: 13px;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark);
+    padding: 25px;
+    text-align: center;
+    color: #c7ced8;
+    font-size: 13px;
+}
+
+.footer strong {
+    color: white;
+}
+
+.footer .credit {
+    color: var(--gold);
+    margin-top: 7px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1050px) {
+    .about-grid {
+        grid-template-columns: 280px 1fr;
+        gap: 30px;
+    }
+
+    .card-grid,
+    .gallery-grid,
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 800px) {
+    .sidebar {
+        transform: translateX(-100%);
+        transition: .3s;
+        width: 270px;
+    }
+
+    body.menu-open .sidebar {
+        transform: translateX(0);
+    }
+
+    .main {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .mobile-header {
+        display: flex;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+    }
+
+    .about-image {
+        max-width: 350px;
+        margin: auto;
+        width: 100%;
+    }
+
+    .hero {
+        min-height: calc(100vh - 55px);
+    }
+}
+
+@media(max-width: 560px) {
+    .section {
+        padding: 55px 20px;
+    }
+
+    .hero {
+        padding: 50px 25px;
+    }
+
+    .hero h2 {
+        font-size: 39px;
+    }
+
+    .card-grid,
+    .gallery-grid,
+    .contact-grid,
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 360px;
+    }
+
+    .gallery-card img {
+        height: 220px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MOBILE HEADER -->
+
+<div class="mobile-header">
+    <strong>Dr. Suresh N. Mali</strong>
+    <button class="menu-btn" id="menuBtn">
+        <i class="bi bi-list"></i>
+    </button>
+</div>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <img src="assets/img/principle3.jpg"
+         class="profile-img"
+         alt="Principal">
+
+    <h1>Dr. Suresh N. Mali</h1>
+    <p class="designation">Principal | DYPCOEI</p>
+
+    <div class="social-links">
+        <a href="#" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="mailto:principal.dypcoei@dypatilef.com">
+            <i class="bi bi-envelope"></i>
+        </a>
+    </div>
+
+    <nav class="nav-menu">
+        <a href="#home" class="active"><i class="bi bi-house"></i> Home</a>
+        <a href="#about"><i class="bi bi-person"></i> About</a>
+        <a href="#education"><i class="bi bi-mortarboard"></i> Education</a>
+        <a href="#experience"><i class="bi bi-briefcase"></i> Experience</a>
+        <a href="#achievements"><i class="bi bi-trophy"></i> Achievements</a>
+        <a href="#awards"><i class="bi bi-award"></i> Awards</a>
+        <a href="#research"><i class="bi bi-lightbulb"></i> Research</a>
+        <a href="#publications"><i class="bi bi-journal-text"></i> Publications</a>
+        <a href="#activities"><i class="bi bi-images"></i> Activities</a>
+        <a href="#contact"><i class="bi bi-envelope"></i> Contact</a>
+    </nav>
+
+</aside>
+
+<!-- MAIN WEBSITE -->
+
+<main class="main">
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <small>PRINCIPAL'S PORTFOLIO</small>
+
+        <h2>Dr. Suresh N. Mali</h2>
+
+        <h3>Principal & Academic Leader</h3>
+
+        <p>
+            Dr. D. Y. Patil College of Engineering and Innovation,
+            Varale, Talegaon, Pune.
+        </p>
+
+        <a href="#about" class="hero-btn">
+            Explore Profile <i class="bi bi-arrow-down-right"></i>
+        </a>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+    <div class="section-title">
+        <span>INTRODUCTION</span>
+        <h2>About the Principal</h2>
+        <p>Professional Profile and Academic Journey</p>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-image">
+            <img src="assets/img/mali2"
+                 alt="Dr. Suresh N. Mali">
+        </div>
+
+        <div class="about-content">
+
+            <h3>Principal & Academic Leader</h3>
+
+            <p>
+                Welcome to the professional portfolio of Dr. Suresh N. Mali,
+                Principal of Dr. D. Y. Patil College of Engineering and
+                Innovation, Varale, Talegaon, Pune.
+            </p>
+
+            <p>
+                This portfolio presents academic contributions,
+                professional experience, achievements, research work
+                and institutional leadership.
+            </p>
+
+            <div class="details">
+
+                <div class="detail">
+                    <i class="bi bi-person"></i>
+                    <strong>Name:</strong> Dr. Suresh N. Mali
+                </div>
+
+                <div class="detail">
+                    <i class="bi bi-briefcase"></i>
+                    <strong>Designation:</strong> Principal
+                </div>
+
+                <div class="detail">
+                    <i class="bi bi-building"></i>
+                    <strong>Institution:</strong> DYPCOEI
+                </div>
+
+                <div class="detail">
+                    <i class="bi bi-geo-alt"></i>
+                    <strong>Location:</strong> Varale, Pune
+                </div>
+
+                <div class="detail">
+                    <i class="bi bi-mortarboard"></i>
+                    <strong>University:</strong> SPPU
+                </div>
+
+                <div class="detail">
+                    <i class="bi bi-book"></i>
+                    <strong>Field:</strong> Engineering Education
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="section section-light" id="education">
+
+    <div class="section-title">
+        <span>ACADEMIC BACKGROUND</span>
+        <h2>Educational Qualifications</h2>
+        <p>Academic Foundation and Qualifications</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Doctor of Philosophy (Ph.D.)</h3>
+            <h4>[University Name]</h4>
+            <p>[Research specialization and year]</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Postgraduate Qualification</h3>
+            <p>[Degree, University and Year]</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Undergraduate Qualification</h3>
+            <p>[Degree, University and Year]</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="section" id="experience">
+
+    <div class="section-title">
+        <span>CAREER</span>
+        <h2>Professional Experience</h2>
+        <p>Academic and Administrative Journey</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Principal</h3>
+            <h4>Dr. D. Y. Patil College of Engineering and Innovation</h4>
+            <p>Varale, Talegaon, Pune</p>
+            <p>
+                Leading academic and institutional activities,
+                promoting quality education, research and innovation.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Previous Academic Positions</h3>
+            <p>[Add previous designation, institution and duration]</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section class="section section-light" id="achievements">
+
+    <div class="section-title">
+        <span>MILESTONES</span>
+        <h2>Achievements</h2>
+        <p>Professional Milestones and Contributions</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-trophy"></i>
+            </div>
+            <h3>Academic Excellence</h3>
+            <p>[Add verified academic achievements]</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-building"></i>
+            </div>
+            <h3>Institutional Development</h3>
+            <p>[Add institutional development contributions]</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-lightbulb"></i>
+            </div>
+            <h3>Innovation & Research</h3>
+            <p>[Add innovation and research achievements]</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AWARDS -->
+
+<section class="section" id="awards">
+
+    <div class="section-title">
+        <span>RECOGNITION</span>
+        <h2>Awards & Recognition</h2>
+        <p>Honours and Professional Recognition</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-award"></i>
+            </div>
+            <h3>Academic Awards</h3>
+            <p>[Award name and year]</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-star"></i>
+            </div>
+            <h3>Professional Recognition</h3>
+            <p>[Recognition and awarding organization]</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-patch-check"></i>
+            </div>
+            <h3>Institutional Honours</h3>
+            <p>[Honour and year]</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- RESEARCH -->
+
+<section class="section section-light" id="research">
+
+    <div class="section-title">
+        <span>DISCOVERY</span>
+        <h2>Research & Innovation</h2>
+        <p>Research Interests and Contributions</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Research Interests</h3>
+            <p>[Add verified research areas]</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Research Projects</h3>
+            <p>[Add project title and details]</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Patents & Intellectual Property</h3>
+            <p>[Add verified patent information]</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PUBLICATIONS -->
+
+<section class="section" id="publications">
+
+    <div class="section-title">
+        <span>SCHOLARLY WORK</span>
+        <h2>Publications</h2>
+        <p>Research Papers, Journals and Books</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-journal-richtext"></i>
+            </div>
+            <h3>International Journal Publications</h3>
+            <p>[Add publication title, journal and year]</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-people"></i>
+            </div>
+            <h3>Conference Publications</h3>
+            <p>[Add conference paper details]</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">
+                <i class="bi bi-book"></i>
+            </div>
+            <h3>Books & Book Chapters</h3>
+            <p>[Add book details]</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACTIVITIES -->
+
+<section class="section section-light" id="activities">
+
+    <div class="section-title">
+        <span>CAMPUS LIFE</span>
+        <h2>Academic Activities</h2>
+        <p>Conferences, Workshops and Institutional Events</p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-card">
+            <img src="assets/img/event"
+                 alt="Conference activity"
+                 loading="lazy">
+            <div class="gallery-caption">
+                <h3>Conferences</h3>
+                <p>[Add conference participation]</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="assets/img/workshop"
+                 alt="Workshop activity"
+                 loading="lazy">
+            <div class="gallery-caption">
+                <h3>Workshops & FDP</h3>
+                <p>[Add workshop activities]</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img src="assets/img/last.jpg"
+                 alt="College event"
+                 loading="lazy">
+            <div class="gallery-caption">
+                <h3>Institutional Activities</h3>
+                <p>[Add institutional events]</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+    <div class="section-title">
+        <span>GET IN TOUCH</span>
+        <h2>Contact</h2>
+        <p>Connect with the Institution</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+                <h3>Address</h3>
+                <p>
+                    Dr. D. Y. Patil College of Engineering and Innovation,
+                    Varale, Talegaon, Pune, Maharashtra, India.
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="bi bi-envelope"></i>
+            <div>
+                <h3>Email</h3>
+                <p>
+                    <a href="mailto:principal.dypcoei@dypatilef.com">
+                        principal.dypcoei@dypatilef.com
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="bi bi-globe"></i>
+            <div>
+                <h3>Website</h3>
+                <p>
+                    <a href="https://www.dypcoei.edu.in/"
+                       target="_blank">
+                        www.dypcoei.edu.in
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <p>© DYPCOEI. All Rights Reserved.</p>
+
+    <p class="credit">
+        Designed by <strong>Incubation Center, DYPCOEI</strong>
+    </p>
+
+</footer>
+
+</main>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const sidebarLinks = document.querySelectorAll(".nav-menu a");
+
+menuBtn.addEventListener("click", function() {
+    document.body.classList.toggle("menu-open");
+});
+
+sidebarLinks.forEach(link => {
+    link.addEventListener("click", function() {
+
+        document.body.classList.remove("menu-open");
+
+        sidebarLinks.forEach(item => {
+            item.classList.remove("active");
+        });
+
+        this.classList.add("active");
+    });
+});
+
+// ACTIVE NAVIGATION WHILE SCROLLING
+
+const sections = document.querySelectorAll("main section[id]");
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+
+            sidebarLinks.forEach(link => {
+
+                link.classList.toggle(
+                    "active",
+                    link.getAttribute("href") === "#" + entry.target.id
+                );
+
+            });
+
+        }
+
+    });
+
+}, {
+    rootMargin: "-35% 0px -55% 0px"
+});
+
+sections.forEach(section => {
+    observer.observe(section);
+});
+
+</script>
+
+</body>
+</html>
